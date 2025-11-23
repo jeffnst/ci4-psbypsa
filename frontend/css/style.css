@@ -1,0 +1,6 @@
+/* frontend/css/style.css */
+
+body {
+  /* Sedikit lebih gelap dari default bootstrap untuk pengetesan */
+  background-color: #e9ecef;
+}

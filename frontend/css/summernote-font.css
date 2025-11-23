@@ -1,0 +1,10 @@
+/* Override font Summernote agar served dari /public */
+@font-face {
+  font-family: "summernote";
+  src: url("/assets/fonts/summernote.woff2") format("woff2"),
+    url("/assets/fonts/summernote.woff") format("woff"),
+    url("/assets/fonts/summernote.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}

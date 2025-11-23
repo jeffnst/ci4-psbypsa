@@ -1,0 +1,420 @@
+{
+  "schema": [
+    {
+      "tab_name": "Data Diri",
+      "forms": [
+        {
+          "name": "data_biodata",
+          "fields": [
+            {
+              "name": "nama",
+              "label": "Nama",
+              "type": "text",
+              "rules": "required|min_length[3]"
+            },
+            {
+              "name": "gender",
+              "label": "Jenis Kelamin",
+              "type": "select",
+              "rules": "required|in_list[L,P]"
+            },
+            {
+              "name": "pob",
+              "label": "Tempat Lahir",
+              "type": "text",
+              "rules": "required"
+            },
+            {
+              "name": "dob",
+              "label": "Tgl. Lahir",
+              "type": "date",
+              "rules": "required"
+            },
+            {
+              "name": "alamat_tinggal",
+              "label": "Alamat Saat Ini",
+              "type": "textarea",
+              "rules": "required"
+            },
+            {
+              "name": "alamat_ktp",
+              "label": "Alamat Asal",
+              "type": "textarea",
+              "rules": "permit_empty"
+            },
+            {
+              "name": "no_whatsapp",
+              "label": "No HP Pribadi",
+              "type": "text",
+              "rules": "required"
+            },
+            {
+              "name": "no_telp",
+              "label": "No HP Ortu",
+              "type": "text",
+              "rules": "permit_empty"
+            },
+            {
+              "name": "agama",
+              "label": "Agama",
+              "type": "select",
+              "rules": "required|in_list[islam,protestan,katolik,hindu,budha]"
+            },
+            {
+              "name": "suku",
+              "label": "Suku Bangsa",
+              "type": "text",
+              "rules": "required"
+            },
+            {
+              "name": "valid_agreement",
+              "label": "Persetujuan Jaminan Data",
+              "type": "checkbox",
+              "rules": "required|in_list[1]"
+            },
+            {
+              "name": "inform_concern",
+              "label": "Persetujuan Penelitian",
+              "type": "radio",
+              "rules": "required|in_list[1,0]"
+            }
+          ]
+        }
+      ],
+      "collections": []
+    },
+    {
+      "tab_name": "Riwayat Pendidikan",
+      "forms": [],
+      "collections": [
+        {
+          "name": "data_pendidikan",
+          "fields": [
+            {
+              "name": "jenjang",
+              "label": "Jenis Institusi",
+              "type": "select",
+              "rules": "required|in_list[SD,SLP,SLA,Universitas,Pasca]"
+            },
+            {
+              "name": "nama_institusi",
+              "label": "Nama Institusi",
+              "type": "text",
+              "rules": "required|min_length[3]"
+            },
+            {
+              "name": "kota",
+              "label": "Kota",
+              "type": "text",
+              "rules": "required|min_length[3]"
+            },
+            {
+              "name": "tahun",
+              "label": "Tahun Lulus",
+              "type": "number",
+              "rules": "required|integer|greater_than_equal_to[1950]|less_than_equal_to[2025]"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tab_name": "Keluarga",
+      "forms": [],
+      "collections": [
+        {
+          "name": "data_keluarga",
+          "fields": [
+            {
+              "name": "posisi",
+              "label": "Posisi",
+              "type": "select",
+              "rules": "required|in_list[Ayah,Ibu,Anak-1,Anak-2,Anak-3,Anak-4,Anak-5,Anak-6]"
+            },
+            {
+              "name": "nama",
+              "label": "Nama",
+              "type": "text",
+              "rules": "required"
+            },
+            {
+              "name": "gender",
+              "label": "Jenis Kelamin",
+              "type": "select",
+              "rules": "required|in_list[L,P]"
+            },
+            {
+              "name": "usia",
+              "label": "Usia",
+              "type": "number",
+              "rules": "required|integer"
+            },
+            {
+              "name": "pendidikan",
+              "label": "Pendidikan",
+              "type": "select",
+              "rules": "required|in_list[SD,SLP,SLA,Universitas,Pasca]"
+            },
+            {
+              "name": "pekerjaan",
+              "label": "Pekerjaan",
+              "type": "text",
+              "rules": "required"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tab_name": "Prestasi",
+      "forms": [],
+      "collections": [
+        {
+          "name": "data_prestasi",
+          "fields": [
+            {
+              "name": "tahun",
+              "label": "Tahun",
+              "type": "number",
+              "rules": "required|integer|greater_than_equal_to[1950]|less_than_equal_to[2025]"
+            },
+            {
+              "name": "capaian",
+              "label": "Prestasi",
+              "type": "text",
+              "rules": "required"
+            },
+            {
+              "name": "tingkat",
+              "label": "Tempat/Level",
+              "type": "text",
+              "rules": "required"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tab_name": "Kegiatan Lainnya",
+      "forms": [],
+      "collections": [
+        {
+          "name": "data_organisasi",
+          "fields": [
+            {
+              "name": "nama_organisasi",
+              "label": "Nama Organisasi",
+              "type": "text",
+              "rules": "required"
+            },
+            {
+              "name": "jenis_organisasi",
+              "label": "Bidang",
+              "type": "text",
+              "rules": "required"
+            },
+            {
+              "name": "jabatan",
+              "label": "Jabatan",
+              "type": "text",
+              "rules": "required"
+            },
+            {
+              "name": "tahun",
+              "label": "Tahun",
+              "type": "number",
+              "rules": "required|integer|greater_than_equal_to[1950]|less_than_equal_to[2025]"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tab_name": "Pilihan Pendidikan",
+      "forms": [],
+      "collections": [
+        {
+          "name": "pilihan_pendidikan",
+          "fields": [
+            {
+              "name": "alasan_prodi",
+              "label": "Alasan Memilih Prodi",
+              "type": "textarea",
+              "rules": "permit_empty|min_length[10]"
+            },
+            {
+              "name": "mk_favorit",
+              "label": "MK Favorit",
+              "type": "textarea",
+              "rules": "permit_empty|min_length[10]"
+            },
+            {
+              "name": "mk_hate",
+              "label": "MK Kurang Disukai",
+              "type": "textarea",
+              "rules": "permit_empty|min_length[10]"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tab_name": "Tuntutan Akademik",
+      "forms": [],
+      "collections": [
+        {
+          "name": "tuntutan_akademik",
+          "fields": [
+            {
+              "name": "adaptasi",
+              "label": "Cara Adaptasi",
+              "type": "textarea",
+              "rules": "permit_empty|min_length[10]"
+            },
+            {
+              "name": "fasilitas",
+              "label": "Fasilitas Belajar",
+              "type": "textarea",
+              "rules": "permit_empty|min_length[10]"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tab_name": "Kendala",
+      "forms": [],
+      "collections": [
+        {
+          "name": "data_kendala",
+          "fields": [
+            {
+              "name": "kendala_utama",
+              "label": "Kendala Utama",
+              "type": "textarea",
+              "rules": "permit_empty|min_length[10]"
+            },
+            {
+              "name": "adaptasi_lingkungan",
+              "label": "Adaptasi Lingkungan",
+              "type": "textarea",
+              "rules": "permit_empty|min_length[10]"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tab_name": "Rencana / Strategi Belajar",
+      "forms": [],
+      "collections": [
+        {
+          "name": "data_rencana_belajar",
+          "fields": [
+            {
+              "name": "cara_belajar",
+              "label": "Cara Belajar",
+              "type": "textarea",
+              "rules": "permit_empty|min_length[10]"
+            },
+            {
+              "name": "rencana_jurusan",
+              "label": "Rencana Jurusan",
+              "type": "textarea",
+              "rules": "permit_empty|min_length[10]"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tab_name": "Inventori Diri (ID)",
+      "forms": [],
+      "collections": [
+        {
+          "name": "deskripsi_diri",
+          "fields": [
+            {
+              "name": "1a",
+              "label": "1a. Ketua/Pemimpin",
+              "type": "select",
+              "rules": "required|in_list[YA,TIDAK]"
+            },
+            {
+              "name": "1b",
+              "label": "1b. Organisasi",
+              "type": "textarea",
+              "rules": "permit_empty"
+            },
+            {
+              "name": "2a",
+              "label": "2a. Pengalaman Melanggar",
+              "type": "textarea",
+              "rules": "permit_empty"
+            },
+            {
+              "name": "2b",
+              "label": "2b. Kegiatan",
+              "type": "textarea",
+              "rules": "permit_empty"
+            },
+            {
+              "name": "2c",
+              "label": "2c. Aturan Dilanggar",
+              "type": "textarea",
+              "rules": "permit_empty"
+            },
+            {
+              "name": "2d",
+              "label": "2d. Akhir Cerita",
+              "type": "textarea",
+              "rules": "permit_empty"
+            },
+            {
+              "name": "3a",
+              "label": "3a. Kegiatan Wawasan",
+              "type": "textarea",
+              "rules": "permit_empty"
+            },
+            {
+              "name": "3b",
+              "label": "3b. Frekuensi",
+              "type": "textarea",
+              "rules": "permit_empty"
+            },
+            {
+              "name": "4a",
+              "label": "4a. Senang Membaca",
+              "type": "select",
+              "rules": "required|in_list[YA,TIDAK]"
+            },
+            {
+              "name": "4b",
+              "label": "4b. Topik Bacaan",
+              "type": "textarea",
+              "rules": "permit_empty"
+            },
+            {
+              "name": "5a",
+              "label": "5a. Cita-cita",
+              "type": "textarea",
+              "rules": "permit_empty"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "forms": ["data_biodata"],
+  "collections": [
+    "data_pendidikan",
+    "data_keluarga",
+    "data_prestasi",
+    "data_organisasi",
+    "pilihan_pendidikan",
+    "tuntutan_akademik",
+    "data_kendala",
+    "data_rencana_belajar",
+    "deskripsi_diri"
+  ]
+}

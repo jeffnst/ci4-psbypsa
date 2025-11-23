@@ -1,0 +1,1 @@
+import{$ as e}from"./sweetalert2.esm.all-Kb2mh9hf.js";e(function(){console.log("Page-specific dashboardAdmin.js loaded!"),e(document).on("ui:add:event",(n,o)=>{console.log(o)}),e(document).on("ui:reload:event",(n,o)=>{console.log(o)}),e(document).on("ui:exportExcel",(n,o)=>{console.log(o)})});

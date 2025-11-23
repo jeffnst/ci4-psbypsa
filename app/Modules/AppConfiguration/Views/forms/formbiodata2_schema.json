@@ -1,0 +1,414 @@
+{
+  "schema": [
+    {
+      "tab_name": "Data Diri",
+      "forms": [
+        {
+          "name": "data_biodata",
+          "fields": [
+            {
+              "name": "nama",
+              "label": "Nama",
+              "type": "text",
+              "rules": "required|min_length[3]"
+            },
+            {
+              "name": "gender",
+              "label": "Jenis Kelamin",
+              "type": "select",
+              "rules": "required|in_list[laki-laki,perempuan]"
+            },
+            {
+              "name": "pob",
+              "label": "Tempat Lahir",
+              "type": "text",
+              "rules": "required"
+            },
+            {
+              "name": "dob",
+              "label": "Tgl. Lahir",
+              "type": "date",
+              "rules": "required"
+            },
+            {
+              "name": "no_whatsapp",
+              "label": "Nomor Whatsapp",
+              "type": "text",
+              "rules": "required"
+            },
+            {
+              "name": "alamat_tinggal",
+              "label": "Alamat Rumah",
+              "type": "textarea",
+              "rules": "required"
+            },
+            {
+              "name": "agama",
+              "label": "Agama",
+              "type": "select",
+              "rules": "required|in_list[islam,protestan,katolik,hindu,budha]"
+            },
+            {
+              "name": "suku",
+              "label": "Suku Bangsa",
+              "type": "text",
+              "rules": "required"
+            },
+            {
+              "name": "pendidikan_akhir",
+              "label": "Pendidikan Terakhir",
+              "type": "select",
+              "rules": "required|in_list[SD,SLP,SLA,D1,D2,D3,D4,S1,S2,S3]"
+            },
+            {
+              "name": "marital",
+              "label": "Status Perkawinan",
+              "type": "select",
+              "rules": "required|in_list[belum_kawin,kawin,cerai_hidup,cerai_mati]"
+            },
+            {
+              "name": "marital_year",
+              "label": "Tahun Menikah",
+              "type": "number",
+              "rules": "permit_empty|integer|greater_than_equal_to[1950]"
+            },
+            {
+              "name": "jumlah_anak",
+              "label": "Jumlah Anak",
+              "type": "number",
+              "rules": "permit_empty|integer|greater_than_equal_to[0]|less_than_equal_to[30]"
+            },
+            {
+              "name": "valid_agreement",
+              "label": "Persetujuan Jaminan Data",
+              "type": "checkbox",
+              "rules": "required|in_list[1,0]"
+            },
+            {
+              "name": "inform_concern",
+              "label": "Persetujuan Penelitian",
+              "type": "radio",
+              "rules": "required|in_list[1,0]"
+            }
+          ]
+        }
+      ],
+      "collections": []
+    },
+    {
+      "tab_name": "Riwayat Pendidikan",
+      "forms": [
+        {
+          "name": "data_keahlian",
+          "fields": [
+            {
+              "name": "keahlian",
+              "label": "Keahlian",
+              "type": "textarea",
+              "rules": "permit_empty|min_length[5]"
+            }
+          ]
+        }
+      ],
+      "collections": [
+        {
+          "name": "data_pendidikan",
+          "fields": [
+            {
+              "name": "jenjang",
+              "label": "Jenis Institusi",
+              "type": "select",
+              "rules": "required|in_list[SD,SLP,SLA,Universitas,Pasca]"
+            },
+            {
+              "name": "nama_institusi",
+              "label": "Nama Institusi",
+              "type": "text",
+              "rules": "required|min_length[3]"
+            },
+            {
+              "name": "kota",
+              "label": "Kota",
+              "type": "text",
+              "rules": "required|min_length[3]"
+            },
+            {
+              "name": "tahun",
+              "label": "Tahun Lulus",
+              "type": "number",
+              "rules": "required|integer|greater_than_equal_to[1950]|less_than_equal_to[2100]"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tab_name": "Pengalaman Kerja",
+      "forms": [],
+      "collections": [
+        {
+          "name": "data_pekerjaan",
+          "fields": [
+            {
+              "name": "instansi",
+              "label": "Nama Instansi",
+              "type": "text",
+              "rules": "required"
+            },
+            {
+              "name": "alamat_instansi",
+              "label": "Alamat Instansi",
+              "type": "text",
+              "rules": "required"
+            },
+            {
+              "name": "jabatan",
+              "label": "Jabatan",
+              "type": "text",
+              "rules": "required"
+            },
+            {
+              "name": "gaji",
+              "label": "Gaji & Tunjangan",
+              "type": "text",
+              "rules": "required"
+            },
+            {
+              "name": "tgl_masuk",
+              "label": "Tanggal Masuk",
+              "type": "date",
+              "rules": "required"
+            },
+            {
+              "name": "tgl_keluar",
+              "label": "Tanggal Keluar",
+              "type": "date",
+              "rules": "permit_empty"
+            },
+            {
+              "name": "alasan_berhenti",
+              "label": "Alasan Berhenti",
+              "type": "textarea",
+              "rules": "permit_empty"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tab_name": "Kegiatan Lainnya",
+      "forms": [
+        {
+          "name": "data_kegiatan",
+          "fields": [
+            {
+              "name": "hobi",
+              "label": "Hobi",
+              "type": "textarea",
+              "rules": "permit_empty|min_length[3]"
+            },
+            {
+              "name": "pengalaman_memimpin",
+              "label": "Pengalaman Memimpin",
+              "type": "textarea",
+              "rules": "permit_empty|min_length[3]"
+            }
+          ]
+        }
+      ],
+      "collections": [
+        {
+          "name": "data_organisasi",
+          "fields": [
+            {
+              "name": "nama_organisasi",
+              "label": "Nama Organisasi",
+              "type": "text",
+              "rules": "required"
+            },
+            {
+              "name": "jenis_organisasi",
+              "label": "Jenis Organisasi",
+              "type": "text",
+              "rules": "required"
+            },
+            {
+              "name": "jabatan",
+              "label": "Jabatan",
+              "type": "text",
+              "rules": "required"
+            },
+            {
+              "name": "tahun",
+              "label": "Tahun",
+              "type": "number",
+              "rules": "required|integer|greater_than_equal_to[1950]|less_than_equal_to[2100]"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tab_name": "Inventori Diri",
+      "forms": [],
+      "collections": [
+        {
+          "name": "deskripsi_diri",
+          "fields": [
+            {
+              "name": "1a",
+              "label": "1a",
+              "type": "textarea",
+              "rules": "permit_empty"
+            },
+            {
+              "name": "1b",
+              "label": "1b",
+              "type": "textarea",
+              "rules": "permit_empty"
+            },
+            {
+              "name": "1c",
+              "label": "1c",
+              "type": "textarea",
+              "rules": "permit_empty"
+            },
+            {
+              "name": "2a",
+              "label": "2a",
+              "type": "textarea",
+              "rules": "permit_empty"
+            },
+            {
+              "name": "2b",
+              "label": "2b",
+              "type": "textarea",
+              "rules": "permit_empty"
+            },
+            {
+              "name": "2c",
+              "label": "2c",
+              "type": "textarea",
+              "rules": "permit_empty"
+            },
+            {
+              "name": "3a",
+              "label": "3a",
+              "type": "textarea",
+              "rules": "permit_empty"
+            },
+            {
+              "name": "3b",
+              "label": "3b",
+              "type": "textarea",
+              "rules": "permit_empty"
+            },
+            {
+              "name": "3c",
+              "label": "3c",
+              "type": "textarea",
+              "rules": "permit_empty"
+            },
+            {
+              "name": "3d",
+              "label": "3d",
+              "type": "textarea",
+              "rules": "permit_empty"
+            },
+            {
+              "name": "3e",
+              "label": "3e",
+              "type": "textarea",
+              "rules": "permit_empty"
+            },
+            {
+              "name": "4a",
+              "label": "4a",
+              "type": "textarea",
+              "rules": "permit_empty"
+            },
+            {
+              "name": "4b",
+              "label": "4b",
+              "type": "textarea",
+              "rules": "permit_empty"
+            },
+            {
+              "name": "4c",
+              "label": "4c",
+              "type": "textarea",
+              "rules": "permit_empty"
+            },
+            {
+              "name": "5a",
+              "label": "5a",
+              "type": "textarea",
+              "rules": "permit_empty"
+            },
+            {
+              "name": "5b",
+              "label": "5b",
+              "type": "textarea",
+              "rules": "permit_empty"
+            },
+            {
+              "name": "5c",
+              "label": "5c",
+              "type": "textarea",
+              "rules": "permit_empty"
+            },
+            {
+              "name": "5d",
+              "label": "5d",
+              "type": "textarea",
+              "rules": "permit_empty"
+            },
+            {
+              "name": "5e",
+              "label": "5e",
+              "type": "textarea",
+              "rules": "permit_empty"
+            },
+            {
+              "name": "6a",
+              "label": "6a",
+              "type": "textarea",
+              "rules": "permit_empty"
+            },
+            {
+              "name": "6b",
+              "label": "6b",
+              "type": "textarea",
+              "rules": "permit_empty"
+            },
+            {
+              "name": "6c",
+              "label": "6c",
+              "type": "textarea",
+              "rules": "permit_empty"
+            },
+            {
+              "name": "7a",
+              "label": "7a",
+              "type": "textarea",
+              "rules": "permit_empty"
+            },
+            {
+              "name": "8a",
+              "label": "8a",
+              "type": "textarea",
+              "rules": "permit_empty"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "forms": ["data_biodata", "data_keahlian", "data_kegiatan"],
+  "collections": [
+    "data_pendidikan",
+    "data_pekerjaan",
+    "data_organisasi",
+    "deskripsi_diri"
+  ]
+}

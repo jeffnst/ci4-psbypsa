@@ -1,0 +1,714 @@
+{
+  "schema": [
+    {
+      "tab_name": "Data Diri",
+      "forms": [
+        {
+          "name": "datadiri",
+          "fields": [
+            {
+              "name": "foto",
+              "label": "Foto Terbaru",
+              "type": "file",
+              "rules": "uploaded[foto]|max_size[foto,2048]|ext_in[foto,jpg,png,pdf]"
+            },
+            {
+              "name": "fullname",
+              "label": "Nama",
+              "type": "text",
+              "rules": "required|min_length[3]"
+            },
+            {
+              "name": "gender",
+              "label": "Jenis Kelamin",
+              "type": "select",
+              "rules": "required|in_list[laki-laki,perempuan]"
+            },
+            {
+              "name": "pob",
+              "label": "Tempat Lahir",
+              "type": "text",
+              "rules": "required"
+            },
+            {
+              "name": "dob",
+              "label": "Tgl. Lahir",
+              "type": "date",
+              "rules": "required"
+            },
+            {
+              "name": "no_whatsapp",
+              "label": "Nomor Whatsapp",
+              "type": "text",
+              "rules": "required"
+            },
+            {
+              "name": "alamat",
+              "label": "Alamat Rumah",
+              "type": "textarea",
+              "rules": "required"
+            },
+            {
+              "name": "agama",
+              "label": "Agama",
+              "type": "select",
+              "rules": "required|in_list[islam,protestan,katolik,hindu,budha]"
+            },
+            {
+              "name": "suku",
+              "label": "Suku Bangsa",
+              "type": "text",
+              "rules": "required"
+            },
+            {
+              "name": "pendidikan_akhir",
+              "label": "Pendidikan Terakhir",
+              "type": "select",
+              "rules": "required|in_list[S1,S2,S3]"
+            },
+            {
+              "name": "universitas",
+              "label": "Universitas",
+              "type": "text",
+              "rules": "required"
+            },
+            {
+              "name": "marital",
+              "label": "Status Perkawinan",
+              "type": "select",
+              "rules": "required|in_list[belum_kawin,kawin,cerai_hidup,cerai_mati]"
+            },
+            {
+              "name": "program_pilihan",
+              "label": "Program Dokter Spesialis",
+              "type": "text",
+              "rules": "required"
+            },
+            {
+              "name": "alasan",
+              "label": "Alasan",
+              "type": "textarea",
+              "rules": "required"
+            },
+            {
+              "name": "bukti_bayar",
+              "label": "Bukti Pembayaran",
+              "type": "file",
+              "rules": "uploaded[bukti_bayar]|max_size[bukti_bayar,2048]|ext_in[bukti_bayar,jpg,png,pdf]"
+            },
+            {
+              "name": "valid_agreement",
+              "label": "Persetujuan Jaminan Data",
+              "type": "radio",
+              "rules": "required|in_list[1,0]"
+            },
+            {
+              "name": "inform_concern",
+              "label": "Persetujuan Penelitian",
+              "type": "radio",
+              "rules": "required|in_list[1,0]"
+            }
+          ]
+        }
+      ],
+      "collections": []
+    },
+    {
+      "tab_name": "Riyawat PPDS",
+      "forms": [
+        {
+          "name": "pernah_ppds",
+          "fields": [
+            {
+              "name": "pernah_ppds",
+              "label": "Pernah seleksi PPDS?",
+              "type": "select",
+              "rules": "required|in_list[pernah,tidak-pernah]"
+            }
+          ]
+        }
+      ],
+      "collections": [
+        {
+          "name": "riwayat_ppds",
+          "fields": [
+            {
+              "name": "program_spesialis",
+              "label": "Program Spesialis",
+              "type": "text",
+              "rules": "required|min_length[3]"
+            },
+            {
+              "name": "perguruan_tinggi",
+              "label": "Perguruan Tinggi",
+              "type": "text",
+              "rules": "required|min_length[3]"
+            },
+            {
+              "name": "bulan",
+              "label": "Bulan",
+              "type": "number",
+              "rules": "required|integer|greater_than_equal_to[1]|less_than_equal_to[12]"
+            },
+            {
+              "name": "tahun",
+              "label": "Tahun",
+              "type": "number",
+              "rules": "required|integer|greater_than_equal_to[1970]|less_than_equal_to[2100]"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tab_name": "Pendidikan Kedokteran",
+      "forms": [],
+      "collections": [
+        {
+          "name": "pendidikan_dokter",
+          "fields": [
+            {
+              "name": "jenjang",
+              "label": "Jenjang",
+              "type": "select",
+              "rules": "required|in_list[S1,Profesi]"
+            },
+            {
+              "name": "perguruan_tinggi",
+              "label": "Perguruan Tinggi",
+              "type": "text",
+              "rules": "required"
+            },
+            {
+              "name": "tahun_masuk",
+              "label": "Tahun Masuk",
+              "type": "number",
+              "rules": "required|integer|greater_than_equal_to[1970]|less_than_equal_to[2100]"
+            },
+            {
+              "name": "tahun_keluar",
+              "label": "Tahun Keluar",
+              "type": "number",
+              "rules": "required|integer|greater_than_equal_to[1970]|less_than_equal_to[2100]"
+            },
+            {
+              "name": "ipk",
+              "label": "IPK",
+              "type": "text",
+              "rules": "required"
+            },
+            {
+              "name": "ijazah",
+              "label": "Ijazah (upload)",
+              "type": "file",
+              "rules": "uploaded[ijazah]|max_size[ijazah,2048]|ext_in[ijazah,jpg,png,pdf]"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tab_name": "Pendidikan Nonformal",
+      "forms": [],
+      "collections": [
+        {
+          "name": "pendidikan_nonformal",
+          "fields": [
+            {
+              "name": "kursus",
+              "label": "Kursus/Pelatihan/ Workshop",
+              "type": "text",
+              "rules": "required"
+            },
+            {
+              "name": "penyelenggara",
+              "label": "Penyelenggara",
+              "type": "text",
+              "rules": "required"
+            },
+            {
+              "name": "kota",
+              "label": "Kota",
+              "type": "text",
+              "rules": "required"
+            },
+            {
+              "name": "waktu_pelaksanaan",
+              "label": "Waktu Pelaksanaan",
+              "type": "date",
+              "rules": "required"
+            },
+            {
+              "name": "sertifikat",
+              "label": "Sertifikat/Lisensi",
+              "type": "file",
+              "rules": "uploaded[sertifikat]|max_size[sertifikat,2048]|ext_in[sertifikat,jpg,png,pdf]"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tab_name": "Organisasi",
+      "forms": [],
+      "collections": [
+        {
+          "name": "organisasi",
+          "fields": [
+            {
+              "name": "nama_organisasi",
+              "label": "Nama Organisasi",
+              "type": "text",
+              "rules": "required"
+            },
+            {
+              "name": "bidang",
+              "label": "Bidang",
+              "type": "text",
+              "rules": "required"
+            },
+            {
+              "name": "jabatan",
+              "label": "Jabatan",
+              "type": "text",
+              "rules": "required"
+            },
+            {
+              "name": "tingkat",
+              "label": "Tingkat",
+              "type": "select",
+              "rules": "required|in_list[lokal,regional,nasional,internasional]"
+            },
+            {
+              "name": "tahun",
+              "label": "Tahun",
+              "type": "number",
+              "rules": "required|integer"
+            },
+            {
+              "name": "bulan",
+              "label": "Bulan",
+              "type": "number",
+              "rules": "required|integer|greater_than_equal_to[0]|less_than_equal_to[11]"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tab_name": "Karya Tulis",
+      "forms": [],
+      "collections": [
+        {
+          "name": "karya_tulis",
+          "fields": [
+            {
+              "name": "judul",
+              "label": "Judul",
+              "type": "text",
+              "rules": "required"
+            },
+            {
+              "name": "penerbit",
+              "label": "Penerbit",
+              "type": "text",
+              "rules": "required"
+            },
+            {
+              "name": "cover",
+              "label": "Cover (upload)",
+              "type": "file",
+              "rules": "uploaded[cover]|max_size[cover,2048]|ext_in[cover,jpg,png,pdf]"
+            },
+            {
+              "name": "hal_pertama",
+              "label": "Halaman Pertama (upload)",
+              "type": "file",
+              "rules": "uploaded[hal_pertama]|max_size[hal_pertama,2048]|ext_in[hal_pertama,jpg,png,pdf]"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tab_name": "Prestasi dan Penghargaan",
+      "forms": [],
+      "collections": [
+        {
+          "name": "prestasi",
+          "fields": [
+            {
+              "name": "bidang",
+              "label": "Bidang",
+              "type": "text",
+              "rules": "required"
+            },
+            {
+              "name": "tingkat",
+              "label": "Tingkat",
+              "type": "select",
+              "rules": "required|in_list[lokal,regional,nasional,internasional]"
+            },
+            {
+              "name": "tahun",
+              "label": "Tahun",
+              "type": "text",
+              "rules": "required"
+            },
+            {
+              "name": "capaian",
+              "label": "Capaian Prestasi",
+              "type": "text",
+              "rules": "required"
+            },
+            {
+              "name": "sertifikat",
+              "label": "Sertifikat (upload)",
+              "type": "file",
+              "rules": "uploaded[sertifikat]|max_size[sertifikat,2048]|ext_in[sertifikat,jpg,png,pdf]"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tab_name": "Pengalaman Kerja",
+      "forms": [],
+      "collections": [
+        {
+          "name": "pengalaman_kerja",
+          "fields": [
+            {
+              "name": "instansi",
+              "label": "Nama Instansi",
+              "type": "text",
+              "rules": "required"
+            },
+            {
+              "name": "jabatan",
+              "label": "Penugasan / Jabatan",
+              "type": "text",
+              "rules": "required"
+            },
+            {
+              "name": "uraian_tugas",
+              "label": "Uraian Tugas",
+              "type": "textarea",
+              "rules": "permit_empty"
+            },
+            {
+              "name": "tgl_masuk",
+              "label": "Masuk",
+              "type": "date",
+              "rules": "required"
+            },
+            {
+              "name": "tgl_keluar",
+              "label": "Keluar",
+              "type": "date",
+              "rules": "permit_empty"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tab_name": "Referensi",
+      "forms": [],
+      "collections": [
+        {
+          "name": "referensi",
+          "fields": [
+            {
+              "name": "nama",
+              "label": "Nama",
+              "type": "text",
+              "rules": "required"
+            },
+            {
+              "name": "hubungan",
+              "label": "Hubungan",
+              "type": "text",
+              "rules": "required"
+            },
+            {
+              "name": "alamat",
+              "label": "Alamat",
+              "type": "text",
+              "rules": "required"
+            },
+            {
+              "name": "no_hp",
+              "label": "No.HP",
+              "type": "text",
+              "rules": "permit_empty"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tab_name": "Deskripsi Diri",
+      "forms": [],
+      "collections": [
+        {
+          "name": "deskripsi_diri",
+          "fields": [
+            {
+              "name": "1a",
+              "label": "1a. Masalah",
+              "type": "textarea",
+              "rules": "permit_empty"
+            },
+            {
+              "name": "1b",
+              "label": "1b. Solusi",
+              "type": "textarea",
+              "rules": "permit_empty"
+            },
+            {
+              "name": "2a",
+              "label": "2a. Dilema",
+              "type": "textarea",
+              "rules": "permit_empty"
+            },
+            {
+              "name": "2b",
+              "label": "2b. Solusi Dilema",
+              "type": "textarea",
+              "rules": "permit_empty"
+            },
+            {
+              "name": "3a",
+              "label": "3a. Situasi Melebihi Harapan",
+              "type": "textarea",
+              "rules": "permit_empty"
+            },
+            {
+              "name": "3b",
+              "label": "3b. Tindakan",
+              "type": "textarea",
+              "rules": "permit_empty"
+            },
+            {
+              "name": "4a",
+              "label": "4a. Kendala Pendidikan",
+              "type": "textarea",
+              "rules": "permit_empty"
+            },
+            {
+              "name": "4b",
+              "label": "4b. Cara Mengatasi",
+              "type": "textarea",
+              "rules": "permit_empty"
+            },
+            {
+              "name": "5a",
+              "label": "5a. Situasi Tugas Sulit",
+              "type": "textarea",
+              "rules": "permit_empty"
+            },
+            {
+              "name": "5b",
+              "label": "5b. Tindakan",
+              "type": "textarea",
+              "rules": "permit_empty"
+            },
+            {
+              "name": "5c",
+              "label": "5c. Dampak Kinerja",
+              "type": "textarea",
+              "rules": "permit_empty"
+            },
+            {
+              "name": "6a",
+              "label": "6a. Situasi Terburuk",
+              "type": "textarea",
+              "rules": "permit_empty"
+            },
+            {
+              "name": "6b",
+              "label": "6b. Tindakan",
+              "type": "textarea",
+              "rules": "permit_empty"
+            },
+            {
+              "name": "6c",
+              "label": "6c. Dampak Kinerja",
+              "type": "textarea",
+              "rules": "permit_empty"
+            },
+            {
+              "name": "7a",
+              "label": "7a. Situasi Tidak Nyaman",
+              "type": "textarea",
+              "rules": "permit_empty"
+            },
+            {
+              "name": "7b",
+              "label": "7b. Tindakan",
+              "type": "textarea",
+              "rules": "permit_empty"
+            },
+            {
+              "name": "7c",
+              "label": "7c. Dampak Kinerja",
+              "type": "textarea",
+              "rules": "permit_empty"
+            },
+            {
+              "name": "8a",
+              "label": "8a. Tugas Sukar",
+              "type": "textarea",
+              "rules": "permit_empty"
+            },
+            {
+              "name": "8b",
+              "label": "8b. Tindakan",
+              "type": "textarea",
+              "rules": "permit_empty"
+            },
+            {
+              "name": "9a",
+              "label": "9a. Situasi Banyak Orang",
+              "type": "textarea",
+              "rules": "permit_empty"
+            },
+            {
+              "name": "9b",
+              "label": "9b. Tindakan",
+              "type": "textarea",
+              "rules": "permit_empty"
+            },
+            {
+              "name": "10a",
+              "label": "10. Kebiasaan Tenggat Waktu",
+              "type": "textarea",
+              "rules": "permit_empty"
+            },
+            {
+              "name": "11a",
+              "label": "11a. Situasi Tidak Diharapkan",
+              "type": "textarea",
+              "rules": "permit_empty"
+            },
+            {
+              "name": "11b",
+              "label": "11b. Perasaan dan Tindakan",
+              "type": "textarea",
+              "rules": "permit_empty"
+            },
+            {
+              "name": "12a",
+              "label": "12a. Tuntutan vs Masalah",
+              "type": "textarea",
+              "rules": "permit_empty"
+            },
+            {
+              "name": "12b",
+              "label": "12b. Perasaan dan Tindakan",
+              "type": "textarea",
+              "rules": "permit_empty"
+            },
+            {
+              "name": "13a",
+              "label": "13a. Masalah Empati",
+              "type": "textarea",
+              "rules": "permit_empty"
+            },
+            {
+              "name": "13b",
+              "label": "13b. Tindakan Empati",
+              "type": "textarea",
+              "rules": "permit_empty"
+            },
+            {
+              "name": "14a",
+              "label": "14a. Situasi Banyak Tugas",
+              "type": "textarea",
+              "rules": "permit_empty"
+            },
+            {
+              "name": "14b",
+              "label": "14b. Tindakan",
+              "type": "textarea",
+              "rules": "permit_empty"
+            },
+            {
+              "name": "15a",
+              "label": "15a. Sifat Positif 1",
+              "type": "text",
+              "rules": "permit_empty"
+            },
+            {
+              "name": "15b",
+              "label": "15b. Sifat Positif 2",
+              "type": "text",
+              "rules": "permit_empty"
+            },
+            {
+              "name": "15c",
+              "label": "15c. Sifat Positif 3",
+              "type": "text",
+              "rules": "permit_empty"
+            },
+            {
+              "name": "15d",
+              "label": "15d. Sifat Positif 4",
+              "type": "text",
+              "rules": "permit_empty"
+            },
+            {
+              "name": "15e",
+              "label": "15e. Sifat Positif 5",
+              "type": "text",
+              "rules": "permit_empty"
+            },
+            {
+              "name": "16a",
+              "label": "16a. Sifat Negatif 1",
+              "type": "text",
+              "rules": "permit_empty"
+            },
+            {
+              "name": "16b",
+              "label": "16b. Sifat Negatif 2",
+              "type": "text",
+              "rules": "permit_empty"
+            },
+            {
+              "name": "16c",
+              "label": "16c. Sifat Negatif 3",
+              "type": "text",
+              "rules": "permit_empty"
+            },
+            {
+              "name": "16d",
+              "label": "16d. Sifat Negatif 4",
+              "type": "text",
+              "rules": "permit_empty"
+            },
+            {
+              "name": "16e",
+              "label": "16e. Sifat Negatif 5",
+              "type": "text",
+              "rules": "permit_empty"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "forms": ["datadiri", "pernah_ppds"],
+  "collections": [
+    "riwayat_ppds",
+    "pendidikan_dokter",
+    "pendidikan_nonformal",
+    "organisasi",
+    "karya_tulis",
+    "prestasi",
+    "pengalaman_kerja",
+    "referensi",
+    "deskripsi_diri"
+  ]
+}
